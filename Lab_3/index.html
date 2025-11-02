@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        h2 {
+            font-size: 2rem;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .button {
+            text-align: center;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 15px 32px;
+            color: white;
+            background-color: #04AA6D;
+            border: 2px solid black;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .btn-group button:hover {
+            background-color: dodgerblue;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>WELCOME</h2>
+    <div class="btn-group">
+        <button onclick="location.href='registration.php'" class=" button">CUSTOMER REGISTRATION</button>
+        <button onclick="location.href='retrieve.php'" class="button">CUSTOMER INFORMATION</button>
+    </div>
+</body>
+
+</html>
